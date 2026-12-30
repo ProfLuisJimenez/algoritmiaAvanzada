@@ -13,8 +13,8 @@
   "dependencies": {
     "body-parser": "^1.20.4",
     "express": "^4.22.1",
-    "handlebars": "^4.7.9",
-    "hbs": "^4.2.0",
+    "handlebars": "^4.7.10",
+    "hbs": "^4.4.0",
     "nodemon": "^3.1.13"
   },
   "nodemonConfig": {
